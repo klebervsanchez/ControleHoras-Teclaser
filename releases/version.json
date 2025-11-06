@@ -1,0 +1,6 @@
+{
+  "version": "2.3.0",
+  "x64": "https://github.com/klebersanchez/Horas-Teclaser/raw/main/releases/ControleHoras_Teclaser_x64.exe",
+  "x86": "https://github.com/klebersanchez/Horas-Teclaser/raw/main/releases/ControleHoras_Teclaser_x86.exe",
+  "notes": "Melhorias de estabilidade, rodapé fixo e menu Sobre com informações da Teclaser."
+}
